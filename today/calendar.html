@@ -18,7 +18,7 @@
 <meta property="og:locale" content="zh_CN">
 <meta property="og:locale:alternate" content="en_US">
 <script>(function(){try{var t=localStorage.getItem("chenhua-theme")||"";if(t!=="light"&&t!=="dark"){var m=document.cookie.match(/(?:^|; )chenhua-theme=([^;]*)/);t=m?decodeURIComponent(m[1]):""}if(t!=="light"&&t!=="dark")t=window.matchMedia&&window.matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";document.documentElement.setAttribute("data-theme",t)}catch(e){}})();</script>
-<link rel="stylesheet" href="/assets/today.css?v=20261202m">
+<link rel="stylesheet" href="/assets/today.css?v=20261202n">
 <script>(function(){try{var t=localStorage.getItem("chenhua-theme")||"";if(t!=="light"&&t!=="dark"){var m=document.cookie.match(/(?:^|; )chenhua-theme=([^;]*)/);t=m?decodeURIComponent(m[1]):""}if(t!=="light"&&t!=="dark")t=window.matchMedia&&window.matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";document.documentElement.setAttribute("data-theme",t)}catch(e){}})();</script>
 <script>(function(){try{var t=localStorage.getItem("chenhua-theme")||"";if(t!=="light"&&t!=="dark"){var m=document.cookie.match(/(?:^|; )chenhua-theme=([^;]*)/);t=m?decodeURIComponent(m[1]):""}if(t!=="light"&&t!=="dark")t=window.matchMedia&&window.matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";document.documentElement.setAttribute("data-theme",t)}catch(e){}})();</script>
 <script>(function(){try{var t=localStorage.getItem("chenhua-theme")||"";if(t!=="light"&&t!=="dark"){var m=document.cookie.match(/(?:^|; )chenhua-theme=([^;]*)/);t=m?decodeURIComponent(m[1]):""}if(t!=="light"&&t!=="dark")t=window.matchMedia&&window.matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";document.documentElement.setAttribute("data-theme",t)}catch(e){}})();</script>
@@ -71,8 +71,8 @@
 <script>(function(){if(history.scrollRestoration)history.scrollRestoration="manual";var months=[].slice.call(document.querySelectorAll(".cal-month"));var links=[].slice.call(document.querySelectorAll(".cal-jump a"));var jump=document.querySelector(".cal-jump");var bar=document.querySelector(".cal-bar");var i=0;var hm=location.hash.match(/month-(\d{2})/);if(hm){i=Math.max(0,Math.min(11,parseInt(hm[1],10)-1));}else{i=new Date().getMonth();}function show(n){i=Math.max(0,Math.min(11,n));months.forEach(function(el,k){el.classList.toggle("is-active",k===i)});links.forEach(function(el,k){el.classList.toggle("is-active",k===i)});var a=links[i];if(a&&jump){jump.scrollLeft=Math.max(0,a.offsetLeft-(jump.clientWidth-a.offsetWidth)/2)}}links.forEach(function(a,k){a.addEventListener("click",function(e){e.preventDefault();show(k)})});var p=bar&&bar.querySelector(".cal-prev"),n=bar&&bar.querySelector(".cal-next");if(p)p.addEventListener("click",function(){show(i-1)});if(n)n.addEventListener("click",function(){show(i+1)});show(i);setTimeout(function(){window.scrollTo(0,0)},0);})();</script>
 <script>(function(){var d=new Date();var md=String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");var el=document.querySelector('.cal-day[data-date="'+md+'"]');if(el)el.classList.add("is-today")})();</script>
 <script>(function(){var imgs=[].slice.call(document.querySelectorAll(".cal-photo,.cal-paint"));function load(el){if(el.dataset.calLoaded==="1")return;el.dataset.calLoaded="1";el.loading="eager";var s=el.getAttribute("src");if(s)el.setAttribute("src",s);}function prime(){var vh=window.innerHeight||800;imgs.forEach(function(el){var r=el.getBoundingClientRect();if(r.top<vh+900&&r.bottom>-220)load(el);});}prime();window.addEventListener("scroll",prime,{passive:true});window.addEventListener("resize",prime,{passive:true});setTimeout(prime,700);})();</script>
-<link rel="stylesheet" href="/assets/app.css?v=20261202m">
-<link rel="stylesheet" href="/assets/static.css?v=20261202m">
+<link rel="stylesheet" href="/assets/app.css?v=20261202n">
+<link rel="stylesheet" href="/assets/static.css?v=20261202n">
 </head>
 <body class="static-body" data-site="photo" data-lang="zh">
 <div class="s-shell">
@@ -106,5 +106,5 @@
 </footer>
 <nav class="tabbar site-tabbar" aria-label="移动导航"><a href="https://chenhua.net/" class="tab">主站</a><a href="https://paint.chenhua.net/" class="tab">绘画史</a><a href="https://painting.chenhua.net/" class="tab">学习绘画</a><a href="https://photo.chenhua.net/" class="tab on">摄影史</a><a href="https://photography.chenhua.net/" class="tab">学习摄影</a><a href="https://ai.chenhua.net/" class="tab">AI 画图</a><a href="https://chenhua.net/images/" class="tab">图片库</a><a href="https://netcn.org/" class="tab">导航</a></nav>
 </div>
-<script src="/assets/site.js?v=20261202m"></script>
+<script src="/assets/site.js?v=20261202n"></script>
 </body></html>
